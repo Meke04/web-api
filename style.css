@@ -1,0 +1,23 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #0e0d0d;
+}
+
+form {
+    border: 2px solid;
+    border-radius: 5px;
+    padding: 20px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+}
+label {
+    margin-top: 15px;
+}
+button {
+    margin-top: 25px;
+    
+}
